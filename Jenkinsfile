@@ -8,7 +8,7 @@ pipeline {
  stage('Checkout') {
  steps {
  git branch:'master',
- url:'https://github.com/SKYFALLrumbles/3.git'
+ url:'https://github.com/bskoushik30-png/employee-app.git'
  }
  }
  stage('Build') {
@@ -37,14 +37,14 @@ pipeline {
  emailext (
  subject: "SUCCESS: ${JOB_NAME} #${BUILD_NUMBER}",
  body: "Build succeeded!\nCheck: ${BUILD_URL}",
- to: "bskoushik06@gmail.com"
+ to: "ddhruva2005@gmail.com"
  )
  }
  failure {
  emailext (
  subject: "FAILED: ${JOB_NAME} #${BUILD_NUMBER}",
  body: "Build failed!\nCheck: ${BUILD_URL}",
- to: "bskoushik06@gmail.com"
+ to: "ddhruva2005@gmail.com"
  )
  }
  } 

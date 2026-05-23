@@ -13,9 +13,10 @@ public class AppTest {
 
         List<String> list = new ArrayList<>();
 
-        list = App.addEmployee(list,"Koushik");
+        list = App.addEmployee(list,"dhruva");
+        list = App.addEmployee(list,"bandli");
 
-        assertEquals(1, list.size());
+        assertEquals(2, list.size());
     }
 
     @Test

@@ -9,8 +9,8 @@ public class App {
 
         List<String> employees = new ArrayList<>();
 
-        employees.add("Koushik");
-        employees.add("Akshay");
+        employees.add("dhruva");
+        employees.add("bandli");
 
         displayEmployees(employees);
     }
